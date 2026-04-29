@@ -1,6 +1,6 @@
 {
   "test_link": {
-    "link": "https://colab.research.google.com/github/NLP-Reichman/assignment-1-n-gram-models-alpn/blob/main/assignment_1.ipynb#scrollTo=J0r5G0JXOo4t"
+    "link": "https://colab.research.google.com/github/NLP-Reichman/assignment-1-n-gram-models-alpn/blob/main/assignment_1.ipynb?usp=sharing"
   },
   "test_preprocess": {
     "vocab_length": 1804
@@ -8,8 +8,8 @@
   "test_build_lm": {
     "english_2_gram_length": 748,
     "english_3_gram_length": 8239,
-    "french_3_gram_length": 8285,
-    "spanish_3_gram_length": 8468
+    "french_3_gram_length": 8286,
+    "spanish_3_gram_length": 8469
   },
   "test_eval": {
     "en_on_en": 26.74,
