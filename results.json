@@ -3,19 +3,19 @@
     "link": null
   },
   "test_preprocess": {
-    "vocab_length": 1805
+    "vocab_length": 1804
   },
   "test_build_lm": {
-    "english_2_gram_length": 749,
-    "english_3_gram_length": 8240,
-    "french_3_gram_length": 8286,
-    "spanish_3_gram_length": 8469
+    "english_2_gram_length": 748,
+    "english_3_gram_length": 8239,
+    "french_3_gram_length": 8285,
+    "spanish_3_gram_length": 8468
   },
   "test_eval": {
-    "en_on_en": 26.75,
-    "en_on_fr": 58.51,
-    "en_on_tl": 70.61,
-    "en_on_nl": 61.43
+    "en_on_en": 26.74,
+    "en_on_fr": 58.49,
+    "en_on_tl": 70.59,
+    "en_on_nl": 61.41
   },
   "test_generate": {
     "english_2_gram": "I amell1Gige omyo & he't",
